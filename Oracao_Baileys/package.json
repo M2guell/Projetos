@@ -1,0 +1,18 @@
+{
+  "name": "oracao-baileys",
+  "version": "1.0.0",
+  "description": "Envio da oracao do dia para um grupo do WhatsApp usando Baileys (sem navegador).",
+  "type": "module",
+  "scripts": {
+    "login": "node enviar.js --login",
+    "manha": "node enviar.js manha",
+    "tarde": "node enviar.js tarde",
+    "noite": "node enviar.js noite"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.9",
+    "@hapi/boom": "^10.0.1",
+    "qrcode-terminal": "^0.12.0",
+    "pino": "^9.5.0"
+  }
+}

@@ -1,0 +1,7 @@
+sessao_zap/
+prontas/
+prontas_pillow/
+*.log
+*.png
+_*.txt
+__pycache__/
